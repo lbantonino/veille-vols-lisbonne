@@ -90,123 +90,9 @@
   },
   "dernieresOffres": [
     {
-      "source": "google",
-      "sens": "retour",
-      "prixParPersonne": 110.5,
-      "bagagesParPersonne": 0,
-      "dansHoraires": false,
-      "requete": "google:retour",
-      "vols": [
-        {
-          "compagnie": "Tap Air Portugal",
-          "numero": "TP 640",
-          "de": "LIS",
-          "vers": "BRU",
-          "depart": "2027-03-08T07:05"
-        }
-      ],
-      "lien": "https://www.google.com/travel/flights?hl=fr&gl=be&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAzLTA4KABqBwgBEgNMSVNyBwgBEgNDUkxyBwgBEgNCUlVAAUABSAFqAhACcAGYAQI&tfu=EgIIAQ",
-      "observeLe": "2026-12-01T21:22:06.014Z"
-    },
-    {
-      "source": "google",
-      "sens": "retour",
-      "prixParPersonne": 113,
-      "bagagesParPersonne": 0,
-      "dansHoraires": false,
-      "requete": "google:retour",
-      "vols": [
-        {
-          "compagnie": "Ryanair",
-          "numero": "FR 1301",
-          "de": "LIS",
-          "vers": "CRL",
-          "depart": "2027-03-08T10:00"
-        }
-      ],
-      "lien": "https://www.google.com/travel/flights?hl=fr&gl=be&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAzLTA4KABqBwgBEgNMSVNyBwgBEgNDUkxyBwgBEgNCUlVAAUABSAFqAhACcAGYAQI&tfu=EgIIAQ",
-      "observeLe": "2026-12-01T21:22:06.014Z"
-    },
-    {
-      "source": "google",
-      "sens": "retour",
-      "prixParPersonne": 121.5,
-      "bagagesParPersonne": 0,
-      "dansHoraires": true,
-      "requete": "google:retour",
-      "vols": [
-        {
-          "compagnie": "Tap Air Portugal",
-          "numero": "TP 646",
-          "de": "LIS",
-          "vers": "BRU",
-          "depart": "2027-03-08T19:55"
-        }
-      ],
-      "lien": "https://www.google.com/travel/flights?hl=fr&gl=be&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAzLTA4KABqBwgBEgNMSVNyBwgBEgNDUkxyBwgBEgNCUlVAAUABSAFqAhACcAGYAQI&tfu=EgIIAQ",
-      "observeLe": "2026-12-01T21:22:06.014Z"
-    },
-    {
-      "source": "google",
-      "sens": "retour",
-      "prixParPersonne": 153.5,
-      "bagagesParPersonne": 0,
-      "dansHoraires": false,
-      "requete": "google:retour",
-      "vols": [
-        {
-          "compagnie": "Tap Air Portugal",
-          "numero": "TP 644",
-          "de": "LIS",
-          "vers": "BRU",
-          "depart": "2027-03-08T13:10"
-        }
-      ],
-      "lien": "https://www.google.com/travel/flights?hl=fr&gl=be&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAzLTA4KABqBwgBEgNMSVNyBwgBEgNDUkxyBwgBEgNCUlVAAUABSAFqAhACcAGYAQI&tfu=EgIIAQ",
-      "observeLe": "2026-12-01T21:22:06.014Z"
-    },
-    {
-      "source": "google",
-      "sens": "retour",
-      "prixParPersonne": 183.5,
-      "bagagesParPersonne": 0,
-      "dansHoraires": false,
-      "requete": "google:retour",
-      "vols": [
-        {
-          "compagnie": "Brussels Airlines",
-          "numero": "SN 3816",
-          "de": "LIS",
-          "vers": "BRU",
-          "depart": "2027-03-08T13:40"
-        }
-      ],
-      "lien": "https://www.google.com/travel/flights?hl=fr&gl=be&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAzLTA4KABqBwgBEgNMSVNyBwgBEgNDUkxyBwgBEgNCUlVAAUABSAFqAhACcAGYAQI&tfu=EgIIAQ",
-      "observeLe": "2026-12-01T21:22:06.014Z"
-    },
-    {
-      "source": "google",
-      "sens": "retour",
-      "prixParPersonne": 184.5,
-      "bagagesParPersonne": 0,
-      "dansHoraires": true,
-      "requete": "google:retour",
-      "vols": [
-        {
-          "compagnie": "Ryanair",
-          "numero": "FR 3609",
-          "de": "LIS",
-          "vers": "CRL",
-          "depart": "2027-03-08T17:05"
-        }
-      ],
-      "lien": "https://www.google.com/travel/flights?hl=fr&gl=be&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAzLTA4KABqBwgBEgNMSVNyBwgBEgNDUkxyBwgBEgNCUlVAAUABSAFqAhACcAGYAQI&tfu=EgIIAQ",
-      "observeLe": "2026-12-01T21:22:06.014Z"
-    },
-    {
       "source": "ryanair",
       "sens": "aller",
-      "prixParPersonne": 109.18,
+      "prixParPersonne": 111.23,
       "bagagesParPersonne": 36,
       "dansHoraires": false,
       "vols": [
@@ -219,12 +105,12 @@
         }
       ],
       "lien": "https://www.ryanair.com/be/fr/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-03-05&dateIn=&isConnectedFlight=false&discount=0&promoCode=&isReturn=false&originIata=CRL&destinationIata=LIS",
-      "observeLe": "2026-12-02T17:30:47.914Z"
+      "observeLe": "2026-12-03T19:35:41.731Z"
     },
     {
       "source": "ryanair",
       "sens": "retour",
-      "prixParPersonne": 119.99,
+      "prixParPersonne": 117.99,
       "bagagesParPersonne": 36,
       "dansHoraires": false,
       "vols": [
@@ -237,12 +123,12 @@
         }
       ],
       "lien": "https://www.ryanair.com/be/fr/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-03-08&dateIn=&isConnectedFlight=false&discount=0&promoCode=&isReturn=false&originIata=LIS&destinationIata=CRL",
-      "observeLe": "2026-12-02T17:30:47.914Z"
+      "observeLe": "2026-12-03T19:35:41.731Z"
     },
     {
       "source": "ryanair",
       "sens": "aller",
-      "prixParPersonne": 124.99,
+      "prixParPersonne": 121.99,
       "bagagesParPersonne": 36,
       "dansHoraires": true,
       "vols": [
@@ -255,12 +141,12 @@
         }
       ],
       "lien": "https://www.ryanair.com/be/fr/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-03-05&dateIn=&isConnectedFlight=false&discount=0&promoCode=&isReturn=false&originIata=CRL&destinationIata=LIS",
-      "observeLe": "2026-12-02T17:30:47.914Z"
+      "observeLe": "2026-12-03T19:35:41.731Z"
     },
     {
       "source": "ryanair",
       "sens": "retour",
-      "prixParPersonne": 206.59,
+      "prixParPersonne": 204.34,
       "bagagesParPersonne": 36,
       "dansHoraires": true,
       "vols": [
@@ -273,34 +159,15 @@
         }
       ],
       "lien": "https://www.ryanair.com/be/fr/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-03-08&dateIn=&isConnectedFlight=false&discount=0&promoCode=&isReturn=false&originIata=LIS&destinationIata=CRL",
-      "observeLe": "2026-12-02T17:30:47.914Z"
+      "observeLe": "2026-12-03T19:35:41.731Z"
     },
     {
       "source": "google",
       "sens": "aller-retour",
-      "prixParPersonne": 227,
+      "prixParPersonne": 217,
       "bagagesParPersonne": 0,
-      "dansHoraires": true,
-      "requete": "google:aller-retour:horaires",
-      "vols": [
-        {
-          "compagnie": "Tap Air Portugal",
-          "numero": "TP 647",
-          "de": "BRU",
-          "vers": "LIS",
-          "depart": "2027-03-05T06:00"
-        }
-      ],
-      "lien": "https://www.google.com/travel/flights?hl=fr&gl=be&curr=EUR&tfs=CBwQAhotEgoyMDI3LTAzLTA1KABAAEgLagcIARIDQ1JMagcIARIDQlJVcgcIARIDTElTGi0SCjIwMjctMDMtMDgoAEARSBdqBwgBEgNMSVNyBwgBEgNDUkxyBwgBEgNCUlVAAUABSAFqAhACcAGYAQE&tfu=EgIIAQ",
-      "observeLe": "2026-12-02T17:30:47.914Z"
-    },
-    {
-      "source": "google",
-      "sens": "aller-retour",
-      "prixParPersonne": 227,
-      "bagagesParPersonne": 0,
-      "dansHoraires": true,
-      "requete": "google:aller-retour:horaires",
+      "dansHoraires": false,
+      "requete": "google:aller-retour",
       "vols": [
         {
           "compagnie": "Tap Air Portugal",
@@ -310,16 +177,16 @@
           "depart": "2027-03-05T11:50"
         }
       ],
-      "lien": "https://www.google.com/travel/flights?hl=fr&gl=be&curr=EUR&tfs=CBwQAhotEgoyMDI3LTAzLTA1KABAAEgLagcIARIDQ1JMagcIARIDQlJVcgcIARIDTElTGi0SCjIwMjctMDMtMDgoAEARSBdqBwgBEgNMSVNyBwgBEgNDUkxyBwgBEgNCUlVAAUABSAFqAhACcAGYAQE&tfu=EgIIAQ",
-      "observeLe": "2026-12-02T17:30:47.914Z"
+      "lien": "https://www.google.com/travel/flights?hl=fr&gl=be&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAzLTA1KABqBwgBEgNDUkxqBwgBEgNCUlVyBwgBEgNMSVMaKRIKMjAyNy0wMy0wOCgAagcIARIDTElTcgcIARIDQ1JMcgcIARIDQlJVQAFAAUgBagIQAnABmAEB&tfu=EgIIAQ",
+      "observeLe": "2026-12-03T19:35:41.731Z"
     },
     {
       "source": "google",
       "sens": "aller-retour",
-      "prixParPersonne": 240,
+      "prixParPersonne": 226,
       "bagagesParPersonne": 0,
-      "dansHoraires": true,
-      "requete": "google:aller-retour:horaires",
+      "dansHoraires": false,
+      "requete": "google:aller-retour",
       "vols": [
         {
           "compagnie": "Brussels Airlines",
@@ -329,16 +196,54 @@
           "depart": "2027-03-05T10:50"
         }
       ],
-      "lien": "https://www.google.com/travel/flights?hl=fr&gl=be&curr=EUR&tfs=CBwQAhotEgoyMDI3LTAzLTA1KABAAEgLagcIARIDQ1JMagcIARIDQlJVcgcIARIDTElTGi0SCjIwMjctMDMtMDgoAEARSBdqBwgBEgNMSVNyBwgBEgNDUkxyBwgBEgNCUlVAAUABSAFqAhACcAGYAQE&tfu=EgIIAQ",
-      "observeLe": "2026-12-02T17:30:47.914Z"
+      "lien": "https://www.google.com/travel/flights?hl=fr&gl=be&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAzLTA1KABqBwgBEgNDUkxqBwgBEgNCUlVyBwgBEgNMSVMaKRIKMjAyNy0wMy0wOCgAagcIARIDTElTcgcIARIDQ1JMcgcIARIDQlJVQAFAAUgBagIQAnABmAEB&tfu=EgIIAQ",
+      "observeLe": "2026-12-03T19:35:41.731Z"
     },
     {
       "source": "google",
       "sens": "aller-retour",
-      "prixParPersonne": 332,
+      "prixParPersonne": 217,
       "bagagesParPersonne": 0,
-      "dansHoraires": true,
-      "requete": "google:aller-retour:horaires",
+      "dansHoraires": false,
+      "requete": "google:aller-retour",
+      "vols": [
+        {
+          "compagnie": "Tap Air Portugal",
+          "numero": "TP 647",
+          "de": "BRU",
+          "vers": "LIS",
+          "depart": "2027-03-05T06:00"
+        }
+      ],
+      "lien": "https://www.google.com/travel/flights?hl=fr&gl=be&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAzLTA1KABqBwgBEgNDUkxqBwgBEgNCUlVyBwgBEgNMSVMaKRIKMjAyNy0wMy0wOCgAagcIARIDTElTcgcIARIDQ1JMcgcIARIDQlJVQAFAAUgBagIQAnABmAEB&tfu=EgIIAQ",
+      "observeLe": "2026-12-03T19:35:41.731Z"
+    },
+    {
+      "source": "google",
+      "sens": "aller-retour",
+      "prixParPersonne": 229.5,
+      "bagagesParPersonne": 0,
+      "dansHoraires": false,
+      "requete": "google:aller-retour",
+      "vols": [
+        {
+          "compagnie": "Ryanair",
+          "numero": "FR 1300",
+          "de": "CRL",
+          "vers": "LIS",
+          "depart": "2027-03-05T15:35"
+        }
+      ],
+      "lien": "https://www.google.com/travel/flights?hl=fr&gl=be&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAzLTA1KABqBwgBEgNDUkxqBwgBEgNCUlVyBwgBEgNMSVMaKRIKMjAyNy0wMy0wOCgAagcIARIDTElTcgcIARIDQ1JMcgcIARIDQlJVQAFAAUgBagIQAnABmAEB&tfu=EgIIAQ",
+      "observeLe": "2026-12-03T19:35:41.731Z"
+    },
+    {
+      "source": "google",
+      "sens": "aller-retour",
+      "prixParPersonne": 240,
+      "bagagesParPersonne": 0,
+      "dansHoraires": false,
+      "requete": "google:aller-retour",
       "vols": [
         {
           "compagnie": "Ryanair",
@@ -348,8 +253,27 @@
           "depart": "2027-03-05T08:10"
         }
       ],
-      "lien": "https://www.google.com/travel/flights?hl=fr&gl=be&curr=EUR&tfs=CBwQAhotEgoyMDI3LTAzLTA1KABAAEgLagcIARIDQ1JMagcIARIDQlJVcgcIARIDTElTGi0SCjIwMjctMDMtMDgoAEARSBdqBwgBEgNMSVNyBwgBEgNDUkxyBwgBEgNCUlVAAUABSAFqAhACcAGYAQE&tfu=EgIIAQ",
-      "observeLe": "2026-12-02T17:30:47.914Z"
+      "lien": "https://www.google.com/travel/flights?hl=fr&gl=be&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAzLTA1KABqBwgBEgNDUkxqBwgBEgNCUlVyBwgBEgNMSVMaKRIKMjAyNy0wMy0wOCgAagcIARIDTElTcgcIARIDQ1JMcgcIARIDQlJVQAFAAUgBagIQAnABmAEB&tfu=EgIIAQ",
+      "observeLe": "2026-12-03T19:35:41.731Z"
+    },
+    {
+      "source": "google",
+      "sens": "aller-retour",
+      "prixParPersonne": 270,
+      "bagagesParPersonne": 0,
+      "dansHoraires": false,
+      "requete": "google:aller-retour",
+      "vols": [
+        {
+          "compagnie": "Tap Air Portugal",
+          "numero": "TP 645",
+          "de": "BRU",
+          "vers": "LIS",
+          "depart": "2027-03-05T17:55"
+        }
+      ],
+      "lien": "https://www.google.com/travel/flights?hl=fr&gl=be&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAzLTA1KABqBwgBEgNDUkxqBwgBEgNCUlVyBwgBEgNMSVMaKRIKMjAyNy0wMy0wOCgAagcIARIDTElTcgcIARIDQ1JMcgcIARIDQlJVQAFAAUgBagIQAnABmAEB&tfu=EgIIAQ",
+      "observeLe": "2026-12-03T19:35:41.731Z"
     }
   ],
   "echecs": {
@@ -357,8 +281,8 @@
     "google": 0
   },
   "google": {
-    "dernierCreneau": "2026-12-02#4",
-    "rotation": 89,
+    "dernierCreneau": "2026-12-03#4",
+    "rotation": 90,
     "niveau": null,
     "soloLe": "2026-11-05",
     "bonusLe": "2026-11-25"
