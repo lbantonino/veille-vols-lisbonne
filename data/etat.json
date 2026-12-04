@@ -204,78 +204,6 @@
       "observeLe": "2026-12-03T19:35:41.731Z"
     },
     {
-      "source": "ryanair",
-      "sens": "aller",
-      "prixParPersonne": 111.23,
-      "bagagesParPersonne": 36,
-      "dansHoraires": false,
-      "vols": [
-        {
-          "compagnie": "Ryanair",
-          "numero": "FR1300",
-          "de": "CRL",
-          "vers": "LIS",
-          "depart": "2027-03-05T15:35:00"
-        }
-      ],
-      "lien": "https://www.ryanair.com/be/fr/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-03-05&dateIn=&isConnectedFlight=false&discount=0&promoCode=&isReturn=false&originIata=CRL&destinationIata=LIS",
-      "observeLe": "2026-12-04T10:17:46.214Z"
-    },
-    {
-      "source": "ryanair",
-      "sens": "retour",
-      "prixParPersonne": 116.99,
-      "bagagesParPersonne": 36,
-      "dansHoraires": false,
-      "vols": [
-        {
-          "compagnie": "Ryanair",
-          "numero": "FR1301",
-          "de": "LIS",
-          "vers": "CRL",
-          "depart": "2027-03-08T10:00:00"
-        }
-      ],
-      "lien": "https://www.ryanair.com/be/fr/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-03-08&dateIn=&isConnectedFlight=false&discount=0&promoCode=&isReturn=false&originIata=LIS&destinationIata=CRL",
-      "observeLe": "2026-12-04T10:17:46.214Z"
-    },
-    {
-      "source": "ryanair",
-      "sens": "aller",
-      "prixParPersonne": 121.99,
-      "bagagesParPersonne": 36,
-      "dansHoraires": true,
-      "vols": [
-        {
-          "compagnie": "Ryanair",
-          "numero": "FR3610",
-          "de": "CRL",
-          "vers": "LIS",
-          "depart": "2027-03-05T08:10:00"
-        }
-      ],
-      "lien": "https://www.ryanair.com/be/fr/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-03-05&dateIn=&isConnectedFlight=false&discount=0&promoCode=&isReturn=false&originIata=CRL&destinationIata=LIS",
-      "observeLe": "2026-12-04T10:17:46.214Z"
-    },
-    {
-      "source": "ryanair",
-      "sens": "retour",
-      "prixParPersonne": 204.34,
-      "bagagesParPersonne": 36,
-      "dansHoraires": true,
-      "vols": [
-        {
-          "compagnie": "Ryanair",
-          "numero": "FR3609",
-          "de": "LIS",
-          "vers": "CRL",
-          "depart": "2027-03-08T17:05:00"
-        }
-      ],
-      "lien": "https://www.ryanair.com/be/fr/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-03-08&dateIn=&isConnectedFlight=false&discount=0&promoCode=&isReturn=false&originIata=LIS&destinationIata=CRL",
-      "observeLe": "2026-12-04T10:17:46.214Z"
-    },
-    {
       "source": "google",
       "sens": "aller",
       "prixParPersonne": 111.5,
@@ -388,6 +316,192 @@
       ],
       "lien": "https://www.google.com/travel/flights?hl=fr&gl=be&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAzLTA1KABqBwgBEgNDUkxqBwgBEgNCUlVyBwgBEgNMSVNAAUABSAFqAhACcAGYAQI&tfu=EgIIAQ",
       "observeLe": "2026-12-04T10:17:46.214Z"
+    },
+    {
+      "source": "ryanair",
+      "sens": "aller",
+      "prixParPersonne": 111.23,
+      "bagagesParPersonne": 36,
+      "dansHoraires": false,
+      "vols": [
+        {
+          "compagnie": "Ryanair",
+          "numero": "FR1300",
+          "de": "CRL",
+          "vers": "LIS",
+          "depart": "2027-03-05T15:35:00"
+        }
+      ],
+      "lien": "https://www.ryanair.com/be/fr/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-03-05&dateIn=&isConnectedFlight=false&discount=0&promoCode=&isReturn=false&originIata=CRL&destinationIata=LIS",
+      "observeLe": "2026-12-04T19:44:50.993Z"
+    },
+    {
+      "source": "ryanair",
+      "sens": "retour",
+      "prixParPersonne": 116.99,
+      "bagagesParPersonne": 36,
+      "dansHoraires": false,
+      "vols": [
+        {
+          "compagnie": "Ryanair",
+          "numero": "FR1301",
+          "de": "LIS",
+          "vers": "CRL",
+          "depart": "2027-03-08T10:00:00"
+        }
+      ],
+      "lien": "https://www.ryanair.com/be/fr/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-03-08&dateIn=&isConnectedFlight=false&discount=0&promoCode=&isReturn=false&originIata=LIS&destinationIata=CRL",
+      "observeLe": "2026-12-04T19:44:50.993Z"
+    },
+    {
+      "source": "ryanair",
+      "sens": "aller",
+      "prixParPersonne": 121.99,
+      "bagagesParPersonne": 36,
+      "dansHoraires": true,
+      "vols": [
+        {
+          "compagnie": "Ryanair",
+          "numero": "FR3610",
+          "de": "CRL",
+          "vers": "LIS",
+          "depart": "2027-03-05T08:10:00"
+        }
+      ],
+      "lien": "https://www.ryanair.com/be/fr/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-03-05&dateIn=&isConnectedFlight=false&discount=0&promoCode=&isReturn=false&originIata=CRL&destinationIata=LIS",
+      "observeLe": "2026-12-04T19:44:50.993Z"
+    },
+    {
+      "source": "ryanair",
+      "sens": "retour",
+      "prixParPersonne": 204.34,
+      "bagagesParPersonne": 36,
+      "dansHoraires": true,
+      "vols": [
+        {
+          "compagnie": "Ryanair",
+          "numero": "FR3609",
+          "de": "LIS",
+          "vers": "CRL",
+          "depart": "2027-03-08T17:05:00"
+        }
+      ],
+      "lien": "https://www.ryanair.com/be/fr/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-03-08&dateIn=&isConnectedFlight=false&discount=0&promoCode=&isReturn=false&originIata=LIS&destinationIata=CRL",
+      "observeLe": "2026-12-04T19:44:50.993Z"
+    },
+    {
+      "source": "google",
+      "sens": "retour",
+      "prixParPersonne": 99.5,
+      "bagagesParPersonne": 0,
+      "dansHoraires": false,
+      "requete": "google:retour",
+      "vols": [
+        {
+          "compagnie": "Tap Air Portugal",
+          "numero": "TP 640",
+          "de": "LIS",
+          "vers": "BRU",
+          "depart": "2027-03-08T07:05"
+        }
+      ],
+      "lien": "https://www.google.com/travel/flights?hl=fr&gl=be&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAzLTA4KABqBwgBEgNMSVNyBwgBEgNDUkxyBwgBEgNCUlVAAUABSAFqAhACcAGYAQI&tfu=EgIIAQ",
+      "observeLe": "2026-12-04T19:44:50.993Z"
+    },
+    {
+      "source": "google",
+      "sens": "retour",
+      "prixParPersonne": 117,
+      "bagagesParPersonne": 0,
+      "dansHoraires": false,
+      "requete": "google:retour",
+      "vols": [
+        {
+          "compagnie": "Ryanair",
+          "numero": "FR 1301",
+          "de": "LIS",
+          "vers": "CRL",
+          "depart": "2027-03-08T10:00"
+        }
+      ],
+      "lien": "https://www.google.com/travel/flights?hl=fr&gl=be&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAzLTA4KABqBwgBEgNMSVNyBwgBEgNDUkxyBwgBEgNCUlVAAUABSAFqAhACcAGYAQI&tfu=EgIIAQ",
+      "observeLe": "2026-12-04T19:44:50.993Z"
+    },
+    {
+      "source": "google",
+      "sens": "retour",
+      "prixParPersonne": 136.5,
+      "bagagesParPersonne": 0,
+      "dansHoraires": true,
+      "requete": "google:retour",
+      "vols": [
+        {
+          "compagnie": "Tap Air Portugal",
+          "numero": "TP 646",
+          "de": "LIS",
+          "vers": "BRU",
+          "depart": "2027-03-08T19:55"
+        }
+      ],
+      "lien": "https://www.google.com/travel/flights?hl=fr&gl=be&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAzLTA4KABqBwgBEgNMSVNyBwgBEgNDUkxyBwgBEgNCUlVAAUABSAFqAhACcAGYAQI&tfu=EgIIAQ",
+      "observeLe": "2026-12-04T19:44:50.993Z"
+    },
+    {
+      "source": "google",
+      "sens": "retour",
+      "prixParPersonne": 153.5,
+      "bagagesParPersonne": 0,
+      "dansHoraires": false,
+      "requete": "google:retour",
+      "vols": [
+        {
+          "compagnie": "Tap Air Portugal",
+          "numero": "TP 644",
+          "de": "LIS",
+          "vers": "BRU",
+          "depart": "2027-03-08T13:10"
+        }
+      ],
+      "lien": "https://www.google.com/travel/flights?hl=fr&gl=be&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAzLTA4KABqBwgBEgNMSVNyBwgBEgNDUkxyBwgBEgNCUlVAAUABSAFqAhACcAGYAQI&tfu=EgIIAQ",
+      "observeLe": "2026-12-04T19:44:50.993Z"
+    },
+    {
+      "source": "google",
+      "sens": "retour",
+      "prixParPersonne": 204.5,
+      "bagagesParPersonne": 0,
+      "dansHoraires": true,
+      "requete": "google:retour",
+      "vols": [
+        {
+          "compagnie": "Ryanair",
+          "numero": "FR 3609",
+          "de": "LIS",
+          "vers": "CRL",
+          "depart": "2027-03-08T17:05"
+        }
+      ],
+      "lien": "https://www.google.com/travel/flights?hl=fr&gl=be&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAzLTA4KABqBwgBEgNMSVNyBwgBEgNDUkxyBwgBEgNCUlVAAUABSAFqAhACcAGYAQI&tfu=EgIIAQ",
+      "observeLe": "2026-12-04T19:44:50.993Z"
+    },
+    {
+      "source": "google",
+      "sens": "retour",
+      "prixParPersonne": 225.5,
+      "bagagesParPersonne": 0,
+      "dansHoraires": false,
+      "requete": "google:retour",
+      "vols": [
+        {
+          "compagnie": "Brussels Airlines",
+          "numero": "SN 3816",
+          "de": "LIS",
+          "vers": "BRU",
+          "depart": "2027-03-08T13:40"
+        }
+      ],
+      "lien": "https://www.google.com/travel/flights?hl=fr&gl=be&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAzLTA4KABqBwgBEgNMSVNyBwgBEgNDUkxyBwgBEgNCUlVAAUABSAFqAhACcAGYAQI&tfu=EgIIAQ",
+      "observeLe": "2026-12-04T19:44:50.993Z"
     }
   ],
   "echecs": {
@@ -395,8 +509,8 @@
     "google": 0
   },
   "google": {
-    "dernierCreneau": "2026-12-04#2",
-    "rotation": 91,
+    "dernierCreneau": "2026-12-04#4",
+    "rotation": 92,
     "niveau": null,
     "soloLe": "2026-11-05",
     "bonusLe": "2026-11-25"
